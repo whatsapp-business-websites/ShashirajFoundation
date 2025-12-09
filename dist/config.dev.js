@@ -12,5 +12,5 @@ window.SITE_CONFIG = {
     saturday: 'SATURDAY: 12PM - 12AM',
     sunday: 'SUNDAY: 12PM - 11PM'
   },
-  facebookDomainVerification: 'sm0t2o8e7jkb1o2pxpq5xhp4a4z5m4'
+  facebookDomainVerification: 'ghestzlrn7r6vgglalj9oaxm72s45z'
 };
